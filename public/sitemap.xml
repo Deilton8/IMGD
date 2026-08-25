@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
+
+
+<url>
+  <loc>https://imgd.org.mz/</loc>
+  <lastmod>2026-01-09T07:50:10+00:00</lastmod>
+  <priority>1.00</priority>
+</url>
+<url>
+  <loc>https://imgd.org.mz/declaracao-de-fe</loc>
+  <lastmod>2026-01-09T07:50:10+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://imgd.org.mz/sobre-imgd</loc>
+  <lastmod>2026-01-09T07:50:10+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://imgd.org.mz/apostolo-jeque</loc>
+  <lastmod>2026-01-09T07:50:10+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://imgd.org.mz/acao-social</loc>
+  <lastmod>2026-01-09T07:50:10+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://imgd.org.mz/conteudos</loc>
+  <changefreq>daily</changefreq>
+  <priority>0.8</priority>
+</url>
+
+<url>
+  <loc>https://imgd.org.mz/conteudos?tipo=evento</loc>
+  <lastmod>2026-01-09T07:50:10+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://imgd.org.mz/conteudos?tipo=sermao</loc>
+  <lastmod>2026-01-09T07:50:10+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://imgd.org.mz/conteudos?tipo=publicacao</loc>
+  <lastmod>2026-01-09T07:50:10+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://imgd.org.mz/contato</loc>
+  <lastmod>2026-01-09T07:50:10+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+
+
+</urlset>

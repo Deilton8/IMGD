@@ -1,0 +1,34 @@
+# Esta pasta guarda ficheiros enviados por utilizadores (imagens, vídeos,
+# áudio, PDFs). Nunca deve executar código, seja qual for a extensão do
+# ficheiro — isto é uma segunda camada de proteção, independente da
+# validação feita em MediaController::create().
+
+# mod_php (Apache com PHP como módulo)
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>
+<IfModule mod_php7.c>
+    php_flag engine off
+</IfModule>
+<IfModule mod_php8.c>
+    php_flag engine off
+</IfModule>
+
+# Configurações cPanel/EasyApache com PHP via suPHP ou FastCGI, onde
+# php_flag não tem qualquer efeito.
+RemoveHandler .php .phtml .php3 .php4 .php5 .php7 .php8 .pht
+RemoveType .php .phtml .php3 .php4 .php5 .php7 .php8 .pht
+
+# Bloqueia o pedido a qualquer ficheiro com extensão de script,
+# independentemente do handler configurado no servidor.
+<IfModule mod_authz_core.c>
+    <FilesMatch "\.(php|phtml|php\d|pht|pl|py|cgi|sh|asp|aspx)$">
+        Require all denied
+    </FilesMatch>
+</IfModule>
+<IfModule !mod_authz_core.c>
+    <FilesMatch "\.(php|phtml|php\d|pht|pl|py|cgi|sh|asp|aspx)$">
+        Order allow,deny
+        Deny from all
+    </FilesMatch>
+</IfModule>
